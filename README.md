@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/yang-mills-chaos. This repository is kept as a read-only archive.
+
 # A lower bound for topological entropy in classical homogeneous SU(2) Yang–Mills mechanics
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
